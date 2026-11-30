@@ -221,49 +221,77 @@ classes:
               none_of:
                 - equals_string: infantometer
 
-  HumanBodyHeightRecord001:
+  AdultHumanBodyHeightRecord:
     is_a: HumanBodyHeightRecord
     description: >-
-      Measurement of linear distance of a standing human body (adult) from the bottom of a flat foot
+      Measurement of linear distance of a human body (adult) from the bottom of a flat foot
+      to the top-most point of the head
+    slot_usage:
+      age_at_measurement:
+        minimum_value: 18
+
+  AdultHumanBodyHeightRecord001:
+    is_a: AdultHumanBodyHeightRecord
+    description: >-
+      Measurement of linear distance of a human body (adult) from the bottom of a flat foot
       to the top-most point of the head measured in centimeters
     slot_usage:
       unit:
         equals_string: cm
-      age_at_measurement:
-        minimum_value: 18
 
-  HumanBodyHeightRecord002:
-    is_a: HumanBodyHeightRecord
+  AdultHumanBodyHeightRecord002:
+    is_a: AdultHumanBodyHeightRecord
     description: >-
-      Measurement of linear distance of a standing human body (adult) from the bottom of a flat foot
+      Measurement of linear distance of a human body (adult) from the bottom of a flat foot
       to the top-most point of the head measured in inches
     slot_usage:
       unit:
         equals_string: "[in_i]"
-      age_at_measurement:
-        minimum_value: 18
 
-  HumanBodyHeightRecord003:
-    is_a: HumanBodyHeightRecord
+  AdultHumanBodyHeightRecord003:
+    is_a: AdultHumanBodyHeightRecord
     description: >-
-      Measurement of linear distance of a standing human body (adult) from the bottom of a flat foot
+      Measurement of linear distance of a human body (adult) from the bottom of a flat foot
       to the top-most point of the head measured in feet
     slot_usage:
       unit:
         equals_string: "[ft_i]"
-      age_at_measurement:
-        minimum_value: 18
 
-  HumanBodyHeightRecord004:
-    is_a: HumanBodyHeightRecord
+  AdultHumanBodyHeightRecord004:
+    is_a: AdultHumanBodyHeightRecord
     description: >-
-      Measurement of linear distance of a standing human body (adult) from the bottom of a flat foot
+      Measurement of linear distance of a human body (adult) from the bottom of a flat foot
       to the top-most point of the head measured in meters
     slot_usage:
       unit:
         equals_string: m
+
+  ChildHumanBodyHeightRecord:
+    is_a: HumanBodyHeightRecord
+    description: >-
+      Measurement of linear distance of a human body (child) from the bottom of a flat foot
+      to the top-most point of the head
+    slot_usage:
       age_at_measurement:
-        minimum_value: 18
+        maximum_value: 18
+
+  ChildHumanBodyHeightRecord001:
+    is_a: ChildHumanBodyHeightRecord
+    description: >-
+      Measurement of linear distance of a human body (child) from the bottom of a flat foot
+      to the top-most point of the head measured in centimeters
+    slot_usage:
+      unit:
+        equals_string: cm
+
+  ChildHumanBodyHeightRecord002:
+    is_a: ChildHumanBodyHeightRecord
+    description: >-
+      Measurement of linear distance of a human body (child) from the bottom of a flat foot
+      to the top-most point of the head measured in inches
+    slot_usage:
+      unit:
+        equals_string: "[in_i]"
   #────────────────────────────────────────────────────────────────
   # Body Weight Microschemas
   #────────────────────────────────────────────────────────────────
