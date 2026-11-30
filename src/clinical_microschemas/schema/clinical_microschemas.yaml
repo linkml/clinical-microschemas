@@ -477,7 +477,7 @@ classes:
           slot_conditions:
             calculated_from:
               # Inputs must be in SI units: weight in kg, height in m.
-              equals_expression: "{AdultHumanBodyWeightRecord} / {HumanBodyHeightRecord}^2"
+              equals_expression: "{AdultHumanBodyWeightRecord} / {AdultHumanBodyHeightRecord}^2"
 
   ChildBodyMassIndexRecord:
     is_a: BodyMassIndexRecord
@@ -493,7 +493,7 @@ classes:
           slot_conditions:
             calculated_from:
               # Inputs must be in SI units: weight in kg, height in m.
-              equals_expression: "{ChildHumanBodyWeightRecord} / {HumanBodyHeightRecord}^2"
+              equals_expression: "{ChildHumanBodyWeightRecord} / {ChildHumanBodyHeightRecord}^2"
 #--------------------------------------------------------------
 #SPIROMETRY
 #-------------------------------------------------------------
