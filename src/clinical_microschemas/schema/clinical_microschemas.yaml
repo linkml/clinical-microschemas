@@ -4046,7 +4046,7 @@ classes:
         any_of:
           - range: DynamicStrokeEnum
           - equals_string: OMOP:4212690
-          - pattern: '^ICD10:(I6[0-9](\.[A-Z0-9]{1,4})?'
+          - pattern: '^ICD10:(I6[0-9](\.[A-Z0-9]{1,4})?)'
 
   HeartDiseaseStatusRecord:
     is_a: ConditionStatusRecord
